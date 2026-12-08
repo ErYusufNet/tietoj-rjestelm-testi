@@ -5,6 +5,7 @@ Resource          ../resources/pages/pim_page.robot
 Test Setup        Open Browser    ${BASE_URL}    chrome
 Test Teardown     Close All Browsers
 
+
 *** Variables ***
 ${BASE_URL}       https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
 ${TEST_USERNAME}  admin
